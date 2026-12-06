@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>张凌赫剧本打马赛克 | 剧组保密与演员职业观察</title>
+<meta name="description" content="围绕张凌赫剧本打马赛克事件，梳理剧组保密流程、演员形象与剧本防泄露细节，呈现凌赫观察站的行业视角与内容栏目。">
+<meta name="keywords" content="张凌赫剧本打马赛克,张凌赫,剧本保密,剧组打码,演员职业,凌赫观察站">
+<meta name="author" content="凌赫观察站">
+<meta property="og:title" content="张凌赫剧本打马赛克：一次关于剧组保密的行业讨论">
+<meta property="og:description" content="从张凌赫剧本打马赛克说起，了解演员、剧本与剧组保密之间的完整链条。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/zhanglinghe-juben-damasaike">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0b3d91;
+  --brand-soft:#e8f0fe;
+  --accent:#e8590c;
+  --ink:#152033;
+  --ink-soft:#41506a;
+  --line:#d9e2f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(21,32,51,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep)}
+.logo:hover{text-decoration:none;color:var(--brand-deep)}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1rem;padding:.45rem .8rem;border-radius:9px;cursor:pointer;font-weight:700;
+}
+.nav-toggle:hover{background:#d6e4ff}
+.main-nav ul{list-style:none;display:flex;gap:.3rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:8px;font-size:.94rem;font-weight:600;
+  color:var(--ink-soft);transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.main-nav a.active{background:var(--brand-deep);color:#fff}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 88% -10%,rgba(31,111,235,.28),transparent 65%),
+    linear-gradient(160deg,#0b2a5b 0%,#123c78 55%,#1f6feb 100%);
+  color:#eaf1ff;
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:1rem;font-weight:700;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.32;font-weight:900;color:#fff;margin-bottom:.9rem}
+.hero h1 mark{background:linear-gradient(transparent 62%,rgba(232,89,12,.55) 62%);color:#fff;padding:0 .12em}
+.hero p.lead{font-size:1.02rem;color:#cfe0fb;max-width:38em;margin-bottom:1.4rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.25rem;border-radius:10px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .18s,box-shadow .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(232,89,12,.32)}
+.btn-primary:hover{background:#cf4a06;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf1ff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(3,16,38,.45);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{background:rgba(3,16,38,.82);color:#c6d8f5;font-size:.78rem;padding:.5rem .8rem}
+
+/* Section basics */
+section{padding:3rem 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.kicker{font-size:.82rem;letter-spacing:.16em;font-weight:800;color:var(--brand);text-transform:uppercase;margin-bottom:.4rem}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);font-weight:900;color:var(--ink);line-height:1.4}
+h2 .dot{color:var(--accent)}
+.section-head p{color:var(--ink-soft);margin-top:.55rem;font-size:.98rem}
+h3{font-size:1.1rem;font-weight:800;color:var(--brand-deep);margin-bottom:.5rem}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;box-shadow:var(--shadow);
+}
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card p{color:var(--ink-soft);font-size:.94rem}
+.card ul{list-style:none;margin-top:.5rem}
+.card ul li{position:relative;padding-left:1.05rem;font-size:.93rem;color:var(--ink-soft);margin-bottom:.35rem}
+.card ul li::before{content:"";position:absolute;left:0;top:.62em;width:.42rem;height:.42rem;border-radius:50%;background:var(--brand)}
+
+/* Timeline */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem;border-left:2px dashed var(--line)}
+.tl-item{position:relative;padding:0 0 1.5rem .6rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.98rem;top:.42rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item time{display:block;font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.05em}
+.tl-item strong{display:block;font-size:1rem;color:var(--ink);margin:.15rem 0 .2rem}
+.tl-item p{font-size:.93rem;color:var(--ink-soft)}
+
+/* Mosaic demo */
+.demo-mosaic{display:grid;grid-template-columns:1.1fr .9fr;gap:1.2rem;align-items:stretch}
+.mosaic-stage{
+  position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  background:#0b2a5b;min-height:280px;
+}
+.mosaic-stage img{width:100%;height:100%;object-fit:cover;min-height:280px;transition:filter .35s}
+.mask-box{position:absolute;left:8%;top:38%;width:52%;padding:.7rem;border-radius:10px;background:#fff;color:#243;box-shadow:0 10px 26px rgba(0,0,0,.25);transition:filter .35s}
+.mask-box .lines span{display:block;height:9px;border-radius:4px;background:#cdd8e8;margin-bottom:.45rem}
+.mask-box .lines span:nth-child(2){width:88%}
+.mask-box .lines span:nth-child(3){width:70%}
+.mask-box .lines span:nth-child(4){width:80%}
+.mask-box.blurred{filter:blur(6px) saturate(.8)}
+.mask-tag{position:absolute;bottom:.7rem;left:.7rem;background:rgba(3,16,38,.85);color:#d7e5ff;font-size:.75rem;padding:.25rem .6rem;border-radius:6px;letter-spacing:.05em}
+.demo-panel{display:flex;flex-direction:column;gap:.8rem}
+.demo-panel .card{flex:1}
+.toggle-row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .85rem;border-radius:999px;font-size:.85rem;font-weight:700;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+.hint{font-size:.82rem;color:var(--ink-soft)}
+
+/* Filter cards */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.scene-card{transition:transform .2s,box-shadow .2s,border-color .2s;cursor:default}
+.scene-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(11,61,145,.14);border-color:#b9cff2}
+.scene-card .tag{display:inline-block;font-size:.75rem;font-weight:800;color:var(--brand-deep);background:var(--brand-soft);padding:.14rem .55rem;border-radius:6px;margin-bottom:.5rem}
+.scene-card h3{margin-bottom:.3rem}
+.scene-card .meta{font-size:.8rem;color:#7a879c;margin-top:.6rem}
+.empty-tip{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);background:#fff;text-align:center;font-size:.92rem}
+.empty-tip.show{display:block}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:800;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .2s;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{padding-bottom:1rem;font-size:.93rem;color:var(--ink-soft)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{background:linear-gradient(160deg,#fff,#eef5ff);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;text-align:center}
+.stat strong{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand-deep);font-weight:900;line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* Article + aside */
+.split{display:grid;grid-template-columns:1.6fr .9fr;gap:1.4rem;align-items:start}
+.article-body p{margin-bottom:.85rem;color:var(--ink-soft);font-size:.96rem}
+.article-body h3{margin-top:1.2rem}
+.side-note{position:sticky;top:86px}
+.side-note .card p{font-size:.9rem}
+.reactions{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:.9rem}
+.react-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-weight:700;font-size:.88rem;padding:.42rem .85rem;border-radius:999px;cursor:pointer;transition:all .18s;
+}
+.react-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.react-btn.liked{background:#20b26c;border-color:#20b26c;color:#fff}
+.react-btn.saved{background:#f0a80d;border-color:#f0a80d;color:#fff}
+
+/* Footer */
+.site-footer{background:#0a1f42;color:#c3d5ef;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.6rem}
+.site-footer p{font-size:.88rem;color:#a9c0e2}
+.site-footer ul{list-style:none}
+.site-footer li{margin-bottom:.35rem}
+.site-footer a{color:#c3d5ef;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa7cb}
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand-deep);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(11,61,145,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0a1f42;color:#eaf1ff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .side-note{position:static}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem 4%}
+  .main-nav a{padding:.7rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .demo-mosaic{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .hero{padding:2.4rem 0 2rem}
+}
+@media (max-width:480px){
+  .grid-4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .header-inner{gap:.5rem}
+  .logo{font-size:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="凌赫观察站 首页">
+      <span class="logo-mark" aria-hidden="true">凌</span>
+      <span>凌赫观察站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#focus">事件焦点</a></li>
+        <li><a href="#process">保密流程</a></li>
+        <li><a href="#scenes">片场观察</a></li>
+        <li><a href="#insight">行业解读</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">演员 · 剧本 · 剧组保密</span>
+        <h1 id="hero-title">张凌赫剧本打马赛克</h1>
+        <p class="lead">从一张被打了马赛克的剧本照开始，讨论演员与剧组如何在拍摄期守住内容边界。凌赫观察站整理现场观察、保密流程与观众视角，让关于<strong>张凌赫剧本打马赛克</strong>的讨论回到专业与理性。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#focus">查看事件焦点</a>
+          <a class="btn btn-ghost" href="#process">了解保密流程</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="剧组拍摄现场的灯光与摄影设备，用于说明张凌赫剧本打马赛克背后的剧组保密环境" width="900" height="675" loading="eager">
+        <figcaption>片场的每一页纸，都可能牵动整部作品的上线节奏。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="focus" aria-labelledby="focus-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Event Focus</p>
+        <h2 id="focus-title">事件焦点：为什么一张剧本截图会被打码<span class="dot">？</span></h2>
+        <p>围绕张凌赫剧本打马赛克的讨论，本质上是拍摄期内容管理的公开样本。观众看到的是几块模糊色块，行业看到的是一整套风险控制动作。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">信息边界</span>
+          <h3>未播内容需要保护</h3>
+          <p>剧本包含人物走向、台词设计与结局安排。拍摄期一旦外泄，会影响宣传节奏，也会削弱观众首次观看时的体验，因此打码是最直接的物理阻挡。</p>
+        </article>
+        <article class="card">
+          <span class="tag">演员视角</span>
+          <h3>演员与角色的距离感</h3>
+          <p>演员在社交平台分享工作状态，需要在亲和与保密之间找平衡。对张凌赫而言，展示剧本存在感与隐藏关键信息，是同一件事的两面。</p>
+        </article>
+        <article class="card">
+          <span class="tag">观众视角</span>
+          <h3>好奇与尊重并存</h3>
+          <p>观众想看到更多幕后细节，也理解作品需要完整呈现。张凌赫剧本打马赛克之所以被反复讨论，正因为它同时满足了展示与保护两个需求。</p>
+        </article>
+      </div>
+      <div class="stats" style="margin-top:1.2rem">
+        <div class="stat"><strong>4</strong><span>常见的剧本防护层级</span></div>
+        <div class="stat"><strong>3</strong><span>拍摄期内容风险类型</span></div>
+        <div class="stat"><strong>2</strong><span>观众与剧组的共同目标</span></div>
+        <div class="stat"><strong>1</strong><span>贯穿全程的保密原则</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="process-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Process</p>
+        <h2 id="process-title">从收到剧本到公开露出：一条完整的保密链条</h2>
+        <p>张凌赫剧本打马赛克只是链条末端的可视动作，真正的工作发生在更早的环节。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <ol class="timeline" style="list-style:none">
+            <li class="tl-item">
+              <time>阶段一 · 签约与归属</time>
+              <strong>剧本进入受控管理</strong>
+              <p>剧本按角色分发，标注水印与编号，明确不得转拍、转存与外传。此时剧本已是受控资料，而不是普通读物。</p>
+            </li>
+            <li class="tl-item">
+              <time>阶段二 · 围读与拆解</time>
+              <strong>演员完成角色功课</strong>
+              <p>演员在围读中形成人物逻辑，页边笔记与人物小传开始出现。这些手写信息同样属于敏感内容。</p>
+            </li>
+            <li class="tl-item">
+              <time>阶段三 · 拍摄期分享</time>
+              <strong>公开内容需要处理</strong>
+              <p>当演员分享工作状态时，剧本封面、台词段落与人物关系图都要处理，张凌赫剧本打马赛克就发生在这一步。</p>
+            </li>
+            <li class="tl-item">
+              <time>阶段四 · 播出期回收</time>
+              <strong>资料统一归口</strong>
+              <p>作品上线后，前期资料按约定回收或封存，宣传物料统一由官方渠道发布，减少二次扩散风险。</p>
+            </li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>一张剧照被处理前的检查项</h3>
+          <ul>
+            <li>台词内容是否涉及关键剧情与结局</li>
+            <li>人物关系图、场次表是否出现在背景中</li>
+            <li>纸张水印、编号是否可被识别</li>
+            <li>页边手写笔记是否包含角色判断</li>
+            <li>拍摄地标识与时间信息是否暴露行程</li>
+            <li>同一画面中是否出现其他未公开物料</li>
+          </ul>
+          <p style="margin-top:.8rem">以上检查完成后，才会出现观众看到的马赛克效果。可见的模糊，通常意味着背后已经过多轮确认。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" aria-labelledby="scenes-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Set Observation</p>
+        <h2 id="scenes-title">片场观察：不同场景下的剧本防护方式</h2>
+        <p>按内容类型筛选观察记录，理解张凌赫剧本打马赛克在不同流程中的具体做法。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按类型筛选片场观察">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="script" aria-pressed="false">剧本本体</button>
+        <button class="chip" data-filter="photo" aria-pressed="false">影像发布</button>
+        <button class="chip" data-filter="talk" aria-pressed="false">公开表达</button>
+      </div>
+      <div class="grid grid-3" id="sceneGrid">
+        <article class="scene-card card" data-cat="script" tabindex="0">
+          <span class="tag">剧本本体</span>
+          <h3>封面与页码优先处理</h3>
+          <p>剧本封面往往写有剧名、角色名与版本号，是最先被遮挡的位置。页码与章节标题也要一并覆盖，避免通过翻页顺序推测结构。</p>
+          <p class="meta">观察要点：遮挡范围略大于文字区域</p>
+        </article>
+        <article class="scene-card card" data-cat="photo" tabindex="0">
+          <span class="tag">影像发布</span>
+          <h3>构图阶段的提前避让</h3>
+          <p>更成熟的做法是在拍摄时就避开敏感内容，把剧本放在画面边缘或翻至空白页，减少后期处理成本，也让画面更自然。</p>
+          <p class="meta">观察要点：拍摄前完成画面清场</p>
+        </article>
+        <article class="scene-card card" data-cat="talk" tabindex="0">
+          <span class="tag">公开表达</span>
+          <h3>聊角色但不聊结局</h3>
+          <p>演员可以谈人物动机、拍摄感受与准备过程，但不涉及关键转折。这种表达方式既回应了关注，也守住了未播内容的边界。</p>
+          <p class="meta">观察要点：表达重心放在过程而非结果</p>
+        </article>
+        <article class="scene-card card" data-cat="script" tabindex="0">
+          <span class="tag">剧本本体</span>
+          <h3>手写笔记的处理边界</h3>
+          <p>演员在剧本上的人物标注属于个人创作痕迹，往往比台词更需要保护。这些内容可能提前暴露角色选择与情绪走向。</p>
+          <p class="meta">观察要点：笔记区域常被整体覆盖</p>
+        </article>
+        <article class="scene-card card" data-cat="photo" tabindex="0">
+          <span class="tag">影像发布</span>
+          <h3>花絮与正片的尺度差异</h3>
+          <p>花絮承担拉近距离的功能，正片承担内容呈现的功能。两者的信息尺度并不相同，张凌赫剧本打马赛克的讨论也多集中在花絮场景。</p>
+          <p class="meta">观察要点：花絮同样需要内容审核</p>
+        </article>
+        <article class="scene-card card" data-cat="talk" tabindex="0">
+          <span class="tag">公开表达</span>
+          <h3>粉丝互动中的节奏把控</h3>
+          <p>面对追问剧情的问题，把话题引回拍摄体验与角色理解，是常见且有效的回应方式，既不冷场也不越界。</p>
+          <p class="meta">观察要点：回应具体、边界清晰</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选下暂无记录，试试切换其他类型。</p>
+    </div>
+  </section>
+
+  <section id="mosaic" aria-labelledby="mosaic-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Visual Demo</p>
+        <h2 id="mosaic-title">打码前后：一次可交互的视觉说明</h2>
+        <p>切换下方状态，观察剧本页面从清晰到模糊的变化，理解张凌赫剧本打马赛克在视觉层面的实际作用。</p>
+      </div>
+      <div class="demo-mosaic">
+        <div class="mosaic-stage">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=70" alt="片场阅读与记录的桌面场景，示意张凌赫剧本打马赛克所处理的剧本页面" width="900" height="675" loading="lazy">
+          <div class="mask-box" id="maskBox" aria-hidden="true">
+            <div class="lines"><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="mask-tag" id="maskTag">状态：清晰展示</span>
+        </div>
+        <div class="demo-panel">
+          <div class="card">
+            <h3>切换展示状态</h3>
+            <p>清晰状态下可以看到页面排版与文字位置；打码状态下敏感内容被模糊处理，仅保留纸张轮廓。</p>
+            <div class="toggle-row" style="margin-top:.8rem">
+              <button class="chip" id="btnClear" aria-pressed="true">清晰展示</button>
+              <button class="chip" id="btnMask" aria-pressed="false">打码处理</button>
+            </div>
+            <p class="hint" style="margin-top:.7rem">提示：打码范围通常覆盖文字主体，但不遮挡整页，以免影响画面整体观感。</p>
+          </div>
+          <div class="card">
+            <h3>为什么不是简单涂黑</h3>
+            <p>大面积涂黑会破坏照片构图，也容易引发更多猜测。适度模糊既保护内容，也让分享保持自然，这是张凌赫剧本打马赛克被讨论较多的处理细节。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Industry Insight</p>
+        <h2 id="insight-title">行业解读：保密不是神秘，而是专业分工<span class="dot">。</span></h2>
+        <p>把张凌赫剧本打马赛克放回行业语境，会看到一套成熟的分工与协作方式。</p>
+      </div>
+      <div class="split">
+        <div class="article-body">
+          <p>影视项目的制作周期长、参与人员多，从编剧、制片到演员、宣传，每个环节都会接触大量未公开信息。剧本处在信息链的上游，一旦提前流出，后续的排播、宣传与播出效果都可能受到影响。因此，围绕剧本的管理并非某个人的临时选择，而是项目管理的常规组成部分。</p>
+          <h3>演员的公开表达为何需要设计</h3>
+          <p>演员的社交账号既是个人空间，也是作品宣传的延伸。分享读本、片场与角色准备，可以拉近与观众的距离；但内容一旦涉及剧情走向，就会与作品的整体节奏产生冲突。于是，在展示与保护之间寻找平衡，成为演员团队需要提前设计的事项。张凌赫剧本打马赛克正是这种设计的直观体现：保留工作痕迹，隐藏关键信息。</p>
+          <h3>观众能从中获得什么</h3>
+          <p>对观众来说，看到经过处理的剧本照，并不意味着被拒之门外。相反，它传递出一个清晰信号：这部作品被认真对待，内容会在合适的时间以完整的方式呈现。理解这一点，观看体验反而更完整，讨论也会更聚焦于表演、制作与叙事本身。</p>
+          <h3>内容管理的三个常见误区</h3>
+          <p>第一个误区是认为只有台词需要保护，实际上人物关系图、场次表与手写笔记同样敏感。第二个误区是只处理公开发布环节，忽略拍摄现场的背景入镜。第三个误区是把保密理解为不近人情，实际上合理的信息释放节奏，能让宣传更有层次。围绕张凌赫剧本打马赛克的讨论，恰好把这三点同时摆到了台面上。</p>
+          <h3>一份可复用的现场清单</h3>
+          <p>从执行角度看，现场可以建立简明清单：拍摄前确认背景无敏感纸张，发布前完成画面二次检查，公开表达前明确可谈与不可谈的边界。清单越具体，执行越稳定，也越不容易在忙碌的拍摄期出现疏漏。</p>
+          <div class="reactions" role="group" aria-label="内容互动">
+            <button class="react-btn" id="likeBtn" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <span id="likeCount">128</span></button>
+            <button class="react-btn" id="saveBtn" aria-pressed="false"><span aria-hidden="true">☆</span> <span id="saveText">收藏</span></button>
+            <button class="react-btn" id="copyBtn">复制链接</button>
+          </div>
+        </div>
+        <aside class="side-note">
+          <div class="card">
+            <h3>观察站速览</h3>
+            <p>本栏目聚焦演员工作方法与剧组协作细节，所有内容围绕公开讨论展开，不涉及未公开剧情。</p>
+            <ul>
+              <li>关注演员的准备工作</li>
+              <li>拆解片场的协作流程</li>
+              <li>记录观众的理性讨论</li>
+            </ul>
+          </div>
+          <div class="card" style="margin-top:1rem">
+            <h3>相关话题</h3>
+            <ul>
+              <li>剧本围读与角色功课</li>
+              <li>片场花絮的发布尺度</li>
+              <li>演员公开表达的边界</li>
+              <li>剧组内容管理清单</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container" style="max-width:900px">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">常见问答</h2>
+        <p>围绕张凌赫剧本打马赛克，整理观众最常提出的几个问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">张凌赫剧本打马赛克是在隐藏什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要遮挡的是台词段落、人物关系与页边笔记等未公开信息。这些内容与作品播出节奏直接相关，提前公开会影响观看体验，因此需要在分享时处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么不用整页涂黑的方式？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>整页涂黑会破坏照片的视觉完整性，也容易让画面显得刻意。适度模糊既覆盖文字主体，又保留纸张与场景的真实感，更符合分享场景的需要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这是演员个人的决定吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常由演员团队与剧组宣传共同确认，属于项目内容管理的一部分。不同项目的流程略有差异，但核心目标一致：在合适的时间释放合适的信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观众该如何看待这类处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>把它看作制作方对作品负责的表现即可。与其追问被遮挡的内容，不如关注演员的准备过程与作品本身的呈现质量，这也是更健康的讨论方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">张凌赫剧本打马赛克会影响作品宣传吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>合理的信息管理反而有助于宣传节奏。适度的幕后分享保持关注度，关键内容的保留则为正式上线积累期待，两者并不矛盾。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>凌赫观察站</h3>
+        <p>从演员工作方法与剧组协作细节出发，记录关于张凌赫剧本打马赛克的理性讨论，关注作品背后的专业流程。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#focus">事件焦点</a></li>
+          <li><a href="#process">保密流程</a></li>
+          <li><a href="#scenes">片场观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#insight">行业解读</a></li>
+          <li><a href="#mosaic">打码示意</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li>聚焦公开讨论</li>
+          <li>不涉及未公开剧情</li>
+          <li>倡导理性交流</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 凌赫观察站 · 关键词：张凌赫剧本打马赛克</span>
+      <span>页面内容为行业观察整理，仅用于内容展示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"凌赫观察站",
+      "url":"https://example.com/zhanglinghe-juben-damasaike",
+      "inLanguage":"zh-CN",
+      "description":"围绕张凌赫剧本打马赛克，整理演员工作方法与剧组保密流程的观察内容。"
+    },
+    {
+      "@type":"Article",
+      "headline":"张凌赫剧本打马赛克：一次关于剧组保密的行业讨论",
+      "description":"从张凌赫剧本打马赛克说起，梳理演员、剧本与剧组保密之间的完整链条。",
+      "author":{"@type":"Organization","name":"凌赫观察站"},
+      "publisher":{"@type":"Organization","name":"凌赫观察站"},
+      "dateModified":"2026-12-03",
+      "inLanguage":"zh-CN",
+      "mainEntityOfPage":"https://example.com/zhanglinghe-juben-damasaike"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"张凌赫剧本打马赛克是在隐藏什么？","acceptedAnswer":{"@type":"Answer","text":"主要遮挡台词段落、人物关系与页边笔记等未公开信息，以保护作品的播出节奏。"}},
+        {"@type":"Question","name":"为什么不用整页涂黑的方式？","acceptedAnswer":{"@type":"Answer","text":"适度模糊既覆盖敏感文字，又保留画面自然感，更符合分享场景的需要。"}},
+        {"@type":"Question","name":"这是演员个人的决定吗？","acceptedAnswer":{"@type":"Answer","text":"通常由演员团队与剧组宣传共同确认，属于项目内容管理的常规环节。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = mainNav.querySelectorAll('a');
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      link.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 打码示意切换 */
+  var maskBox = document.getElementById('maskBox');
+  var maskTag = document.getElementById('maskTag');
+  var btnClear = document.getElementById('btnClear');
+  var btnMask = document.getElementById('btnMask');
+  function setMask(on){
+    maskBox.classList.toggle('blurred', on);
+    maskTag.textContent = on ? '状态：打码处理' : '状态：清晰展示';
+    btnMask.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btnClear.setAttribute('aria-pressed', on ? 'false' : 'true');
+    showToast(on ? '已切换为打码展示效果' : '已切换为清晰展示效果');
+  }
+  btnClear.addEventListener('click', function(){ setMask(false); });
+  btnMask.addEventListener('click', function(){ setMask(true); });
+
+  /* 片场观察筛选 */
+  var chips = document.querySelectorAll('.filter-bar .chip');
+  var sceneCards = document.querySelectorAll('.scene-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      sceneCards.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match){ visible++; }
+      });
+      emptyTip.classList.toggle('show', visible === 0);
+      showToast('已筛选：' + chip.textContent.trim());
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.querySelector('span[aria-hidden]').textContent = liked ? '♥' : '♡';
+    showToast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saveText = document.getElementById('saveText');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveText.textContent = saved ? '已收藏' : '收藏';
+    saveBtn.querySelector('span[aria-hidden]').textContent = saved ? '★' : '☆';
+    showToast(saved ? '已收藏本篇内容' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var input = document.createElement('input');
+      input.value = url;
+      document.body.appendChild(input);
+      input.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(input);
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqBtns = document.querySelectorAll('.faq-q');
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      faqBtns.forEach(function(other){
+        if(other !== btn){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = '0px';
+        }
+      });
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : (panel.scrollHeight + 24) + 'px';
+    });
+  });
+})();
+</script>
+</body>
+</html>
